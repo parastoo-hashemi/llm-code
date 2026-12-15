@@ -7,7 +7,15 @@ authors = [
     { name = "Parastoo Hashemi", email = "55708140+parastoo-hashemi@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "minsearch>=0.2.0",
+    "openai>=3.68.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "sqlitesearch>=0.3.0",
+]
 
 [project.scripts]
 llm-code = "llm_code:main"
